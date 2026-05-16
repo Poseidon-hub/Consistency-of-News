@@ -1,0 +1,1 @@
+"""RuNews Headline Consistency package."""

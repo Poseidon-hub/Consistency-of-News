@@ -1,0 +1,3 @@
+pair_id,title_article_id,text_article_id,title,text,label,negative_type,title_categories,text_categories,title_source_url,text_source_url
+sample_pos_001,sample_001,sample_001,В Москве открылась новая станция метро,В Москве состоялось открытие новой станции метро.,1,positive,"[""Россия"", ""Транспорт""]","[""Россия"", ""Транспорт""]",sample,sample
+sample_neg_001,sample_001,sample_002,В Москве открылась новая станция метро,В Санкт-Петербурге начал работу новый трамвайный маршрут.,0,same_category_negative,"[""Россия"", ""Транспорт""]","[""Россия"", ""Транспорт""]",sample,sample
